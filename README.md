@@ -1,35 +1,42 @@
-<div align="center">
+<img src="./assets/pollodev.svg" alt="PolloDEV" width="960">
 
-  # Hey there! I'm Polloo 👋
-  
-  ### Software Developer & AI Systems Builder
-  
-  *Passionate about macOS automation, Python, Lua, and intelligent local AI systems.*
+# PolloDEV
 
-  ---
+**Software Developer · Game Developer · AI Systems Builder**
 
-</div>
+[Portfolio · English](https://perrodevs.github.io/en/) · [Portafolio · Español](https://perrodevs.github.io/)
 
-### 🛠️ Technologies & Tools
+## About me
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
+I build games, local AI systems, and interfaces. I like working on projects where the details matter, from how long a chess engine gets to think to what happens when an AI tool changes a file.
 
----
+## Featured projects
 
-### 🚀 Featured Projects
+### [3DS Chess](https://perrodevs.github.io/en/projects/3ds-chess/)
+Nintendo 3DS homebrew with a custom C++17 chess engine, offline opponents, and a dual-screen interface. The latest release candidate is still awaiting validation on physical hardware.
 
-* 🧠 **[MacBrain](https://github.com/Perrodevs/MacBrain):** Local AI agent for macOS with semantic memory, native tool calling, and Apple Silicon hardware acceleration.
-* 🛠️ **[PolloUILib](https://github.com/Perrodevs/PolloUILib):** Custom UI library built with Lua.
+### [MacBrain](https://github.com/Perrodevs/MacBrain)
+A local AI agent for macOS with persistent sessions, semantic memory, and a permission layer for tool execution.
 
----
+### [PolloUILib](https://github.com/Perrodevs/PolloUILib)
+A Luau UI library for Roblox with searchable navigation, configurable themes, reusable controls, and explicit window cleanup.
 
-### ⚡ Quick Stats & Focus
+## Tech stack
 
-* 🔭 **Currently working on:** Enhancing MacBrain's native macOS architecture (FTS5, MLX, Vision Framework).
-* 🌱 **Learning:** High-performance local AI inference and advanced macOS system integrations.
+C++17 · Python · Luau · SQLite · Git · macOS · Nintendo 3DS homebrew
+
+## Currently building
+
+**3DS Chess** is in release-candidate testing. **MacBrain** is my project for exploring local inference, persistent context, and tool permissions on macOS.
+
+## Engineering interests
+
+Game engines and constrained hardware · Local inference and agent runtimes · Developer tooling · Interface systems
+
+## GitHub activity
+
+[Contribution history](https://github.com/Perrodevs?tab=overview) · [Public repositories](https://github.com/Perrodevs?tab=repositories)
+
+## Contact
+
+[GitHub @Perrodevs](https://github.com/Perrodevs)
