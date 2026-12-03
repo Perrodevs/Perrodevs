@@ -1,0 +1,56 @@
+name: Profile graphics
+
+on:
+  push:
+    branches: [main, 'codex/**']
+    paths: ['README.md', 'data/**', 'scripts/**', 'assets/**', '.github/workflows/profile.yml']
+  schedule:
+    - cron: '19 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-graphics-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Test generation and check tracked artwork
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/profile.py --local
+          git diff --exit-code
+      - name: Verify live GitHub data and render graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Refresh profile graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/profile.py
+      - name: Commit changed graphics
+        run: |
+          git add README.md assets/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile graphics'
+          git push origin HEAD:main

@@ -1,42 +1,119 @@
-<img src="./assets/pollodev.svg" alt="PolloDEV" width="960">
+<div align="center">
 
-# PolloDEV
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/hero-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/hero-static-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/hero-light.svg">
+  <img alt="PolloDEV — Build, experiment, ship" src="./assets/banners/hero-dark.svg" width="720">
+</picture>
 
-**Software Developer · Game Developer · AI Systems Builder**
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/intro-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/intro-static-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/intro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/intro-light.svg">
+  <img alt="Software developer building local AI systems, games and developer tools" src="./assets/banners/intro-dark.svg" width="720">
+</picture>
 
-[Portfolio · English](https://perrodevs.github.io/en/) · [Portafolio · Español](https://perrodevs.github.io/)
+[**Portfolio · English**](https://perrodevs.github.io/en/) · [**Portafolio · Español**](https://perrodevs.github.io/) · [**Public repositories**](https://github.com/Perrodevs?tab=repositories)
+
+</div>
 
 ## About me
 
-I build games, local AI systems, and interfaces. I like working on projects where the details matter, from how long a chess engine gets to think to what happens when an AI tool changes a file.
+I build desktop apps, local AI systems, and games. I like making software that can do more on the hardware you already have, from a macOS agent that remembers context to a chess engine that runs on a Nintendo 3DS. I share source code for the tools I build so others can explore how they work.
 
 ## Featured projects
 
-### [3DS Chess](https://perrodevs.github.io/en/projects/3ds-chess/)
-Nintendo 3DS homebrew with a custom C++17 chess engine, offline opponents, and a dual-screen interface. The latest release candidate is still awaiting validation on physical hardware.
+<div align="center">
 
-### [MacBrain](https://github.com/Perrodevs/MacBrain)
-A local AI agent for macOS with persistent sessions, semantic memory, and a permission layer for tool execution.
+<a href="https://github.com/Perrodevs/devpulse">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/devpulse-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/devpulse-light.svg">
+  <img alt="DevPulse — GitHub analytics and hybrid AI insights. Rust, Tauri, React, TypeScript. Public beta, MIT." src="./assets/projects/devpulse-dark.svg" width="370">
+</picture>
+</a>
+<a href="https://github.com/Perrodevs/Continuum">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/continuum-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/continuum-light.svg">
+  <img alt="Continuum — Local AI workspace for Apple Silicon. Version 1.0.0, build from source." src="./assets/projects/continuum-dark.svg" width="370">
+</picture>
+</a>
 
-### [PolloUILib](https://github.com/Perrodevs/PolloUILib)
-A Luau UI library for Roblox with searchable navigation, configurable themes, reusable controls, and explicit window cleanup.
+<a href="https://github.com/Perrodevs/3ds-chess">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/chess-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/chess-light.svg">
+  <img alt="3DS Chess — C++17 dual-screen homebrew chess with offline rivals. RC2 hardware testing pending." src="./assets/projects/chess-dark.svg" width="370">
+</picture>
+</a>
+<a href="https://github.com/Perrodevs/MacBrain">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/macbrain-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/macbrain-light.svg">
+  <img alt="MacBrain — Local AI agent with persistent memory. Python, SQLite and LM Studio." src="./assets/projects/macbrain-dark.svg" width="370">
+</picture>
+</a>
 
-## Tech stack
+</div>
 
-C++17 · Python · Luau · SQLite · Git · macOS · Nintendo 3DS homebrew
+- **DevPulse** · [Source](https://github.com/Perrodevs/devpulse) · [v1.0.0-beta.1](https://github.com/Perrodevs/devpulse/releases/tag/v1.0.0-beta.1) · Apple Silicon macOS, experimental Windows x64
+- **Continuum** · [Source](https://github.com/Perrodevs/Continuum) · [v1.0.0](https://github.com/Perrodevs/Continuum/releases/tag/v1.0.0)
+- **3DS Chess** · [Source](https://github.com/Perrodevs/3ds-chess) · [1.4.0 RC2 branch](https://github.com/Perrodevs/3ds-chess/tree/fix/stability-quality-update)
+- **MacBrain** · [Source](https://github.com/Perrodevs/MacBrain) · [Architecture](https://github.com/Perrodevs/MacBrain/blob/main/ARCHITECTURE.md)
+- **PolloUILib** · [Luau UI library for Roblox](https://github.com/Perrodevs/PolloUILib)
 
-## Currently building
+## 30 Days, 30 Projects
 
-**3DS Chess** is in release-candidate testing. **MacBrain** is my project for exploring local inference, persistent context, and tool permissions on macOS.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/challenge/progress-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/challenge/progress-light.svg">
+  <img alt="30 Days, 30 Projects dashboard. Text summary below." src="./assets/challenge/progress-dark.svg" width="720">
+</picture>
 
-## Engineering interests
+<!-- challenge:start -->
+**1 of 30 complete** · 29 pending
 
-Game engines and constrained hardware · Local inference and agent runtimes · Developer tooling · Interface systems
+- Day 01 · [DevPulse](https://github.com/Perrodevs/devpulse/releases/tag/v1.0.0-beta.1)
+<!-- challenge:end -->
+
+## Technology stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/branding/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/branding/stack-light.svg">
+  <img alt="Languages: Rust, TypeScript, Python, C++17, Luau. Frontend: React, Vite, CSS. Backend and data: SQLite and Rust services. Local AI: LM Studio and Ollama. Desktop: Tauri and macOS. Games: devkitARM, libctru and Roblox. Tools: Git and GitHub Actions." src="./assets/branding/stack-dark.svg" width="480">
+</picture>
+
+</div>
 
 ## GitHub activity
 
-[Contribution history](https://github.com/Perrodevs?tab=overview) · [Public repositories](https://github.com/Perrodevs?tab=repositories)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/repositories-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats/repositories-light.svg">
+  <img alt="Public repository counts, stars received and primary repository languages" src="./assets/stats/repositories-dark.svg" width="720">
+</picture>
 
-## Contact
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/contribution-snake-static-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/contribution-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-light.svg">
+  <img alt="Animated snake across the recent public GitHub activity calendar" src="./assets/animations/contribution-snake-dark.svg" width="720">
+</picture>
 
-[GitHub @Perrodevs](https://github.com/Perrodevs)
+[Explore GitHub activity](https://github.com/Perrodevs?tab=overview)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/footer-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/footer-static-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/footer-light.svg">
+  <img alt="From ideas to real software." src="./assets/banners/footer-dark.svg" width="720">
+</picture>
