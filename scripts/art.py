@@ -75,8 +75,8 @@ def hero(p):
   <animate attributeName="stroke-dashoffset" from="100" to="0" begin="{i * 0.7}s" dur="{duration}s" repeatCount="indefinite"/>
 </path>''')
     particles = "".join(
-        f'<circle cx="{x}" cy="{y}" r="{r}" fill="{p["violet"]}" opacity=".35">'
-        f'<animate class="motion" attributeName="opacity" values=".28;.75;.28" dur="{4+i}s" repeatCount="indefinite"/></circle>'
+        f'<circle class="motion" cx="{x}" cy="{y}" r="{r}" fill="{p["violet"]}" opacity=".35">'
+        f'<animate attributeName="opacity" values=".28;.75;.28" dur="{4+i}s" repeatCount="indefinite"/></circle>'
         for i, (x, y, r) in enumerate([(480, 89, 3), (531, 138, 2), (625, 85, 3), (641, 173, 2), (453, 168, 2)])
     )
     return svg("PolloDEV. Build, experiment, ship.", 240, p, f'''
@@ -152,9 +152,9 @@ def stack(p):
 def footer(p):
     return svg("From ideas to real software.", 77, p, f'''
 <path d="M0 38h75l20-20h70m390 40h65l20-20h80" fill="none" stroke="{p['edge']}"/>
-<path class="motion" d="M0 38h75l20-20h70m390 40h65l20-20h80" pathLength="100" stroke-dasharray="11 89"
- stroke="url(#accent)" fill="none" stroke-width="2">
-<animate attributeName="stroke-dashoffset" from="100" to="0" dur="7s" repeatCount="indefinite"/>
-</path>
+<g class="motion" fill="url(#accent)">
+  <circle r="3.5"><animateMotion path="M2 38H75L95 18H165" dur="6s" repeatCount="indefinite"/></circle>
+  <circle r="3.5"><animateMotion path="M555 58H620L640 38H718" dur="6s" repeatCount="indefinite"/></circle>
+</g>
 {label(360, 46, "From ideas to real software.", 24, p['ink'], anchor="middle")}
 ''')
