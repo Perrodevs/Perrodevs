@@ -9,11 +9,11 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/intro-static-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/intro-static-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/intro-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/intro-light.svg">
-  <img alt="Software developer building local AI systems, games and developer tools" src="./assets/banners/intro-dark.svg" width="720">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/typing-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/typing-static-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banners/typing-light.svg">
+  <img alt="Software developer building local AI systems, games and developer tools" src="./assets/banners/typing-dark.svg" width="720">
 </picture>
 
 [**Portfolio · English**](https://perrodevs.github.io/en/) · [**Portafolio · Español**](https://perrodevs.github.io/) · [**Public repositories**](https://github.com/Perrodevs?tab=repositories)

@@ -184,7 +184,7 @@ def main():
         print(f"{len(repos)} original public repositories, {sum(r['stargazers_count'] for r in repos)} stars, {sum(days.values())} {source.lower()}.")
     for theme, colors in THEMES.items():
         outputs = {
-            "banners/hero": hero(colors), "banners/intro": intro(colors), "banners/footer": footer(colors),
+            "banners/hero": hero(colors), "banners/typing": intro(colors), "banners/footer": footer(colors),
             "branding/stack": stack(colors), "challenge/progress": challenge(colors, total, projects, latest),
         }
         for key, content in PROJECTS.items():
