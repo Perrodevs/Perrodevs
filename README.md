@@ -78,11 +78,15 @@ I build desktop apps, local AI systems, and games. I like making software that c
 
 ## Technology stack
 
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/branding/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/branding/stack-light.svg">
   <img alt="Languages: Rust, TypeScript, Python, C++17, Luau. Frontend: React, Vite, CSS. Backend and data: SQLite and Rust services. Local AI: LM Studio and Ollama. Desktop: Tauri and macOS. Games: devkitARM, libctru and Roblox. Tools: Git and GitHub Actions." src="./assets/branding/stack-dark.svg" width="480">
 </picture>
+
+</div>
 
 ## GitHub activity
 
