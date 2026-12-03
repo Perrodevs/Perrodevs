@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="147" viewBox="0 0 380 147" role="img" aria-labelledby="title">
+<title id="title">Continuum</title>
+<defs>
+  <linearGradient id="accent"><stop stop-color="#6741b3"/><stop offset="1" stop-color="#2358a0"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#e2d3ff"/><stop offset="1" stop-color="#e2d3ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e7e0f4"/></pattern>
+  <clipPath id="panel"><rect x="1" y="1" width="378" height="145" rx="17"/></clipPath>
+  
+</defs>
+<style>
+  .motion { display: inline }
+  .still { display: none }
+  @media (prefers-reduced-motion: reduce) {
+    .motion { display: none }
+    .still { display: inline }
+  }
+</style>
+<rect x="1" y="1" width="378" height="145" rx="17" fill="#f7f5ff" stroke="#cbc3e2"/>
+<g clip-path="url(#panel)">
+
+<ellipse cx="345" cy="43" rx="139" ry="114" fill="url(#halo)"/>
+<path d="M295 1v18l30 30h55m-62-48v14l31 31v42l22 22h9" fill="none" stroke="#cbc3e2"/>
+<rect x="17" y="17" width="38" height="38" rx="8" fill="#eeebfc" stroke="#cbc3e2"/>
+<path d="M16 16c-4-8-12-8-12 0s8 8 12 0 12-8 12 0-8 8-12 0Z" transform="translate(24 24) scale(0.75)" fill="none" stroke="#6741b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="43" font-family="system-ui,-apple-system,sans-serif" font-size="25" fill="#211a35" font-weight="760" text-anchor="start">Continuum</text>
+<text x="18" y="79" font-family="system-ui,-apple-system,sans-serif" font-size="16" fill="#514765" font-weight="500" text-anchor="start">Local AI workspace for Apple Silicon</text>
+<text x="18" y="106" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" fill="#211a35" font-weight="500" text-anchor="start">Rust · Tauri · React · SQLite</text>
+<circle cx="23" cy="125" r="3.5" fill="#2358a0"/>
+<text x="34" y="130" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#6741b3" font-weight="700" text-anchor="start">V1.0.0 · BUILD FROM SOURCE</text>
+
+</g>
+</svg>

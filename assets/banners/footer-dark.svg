@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="77" viewBox="0 0 720 77" role="img" aria-labelledby="title">
+<title id="title">From ideas to real software.</title>
+<defs>
+  <linearGradient id="accent"><stop stop-color="#c8afff"/><stop offset="1" stop-color="#9abaff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#302452"/><stop offset="1" stop-color="#302452" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#282b3e"/></pattern>
+  <clipPath id="panel"><rect x="1" y="1" width="718" height="75" rx="17"/></clipPath>
+  
+</defs>
+<style>
+  .motion { display: inline }
+  .still { display: none }
+  @media (prefers-reduced-motion: reduce) {
+    .motion { display: none }
+    .still { display: inline }
+  }
+</style>
+<rect x="1" y="1" width="718" height="75" rx="17" fill="#101118" stroke="#353953"/>
+<g clip-path="url(#panel)">
+
+<path d="M0 38h75l20-20h70m390 40h65l20-20h80" fill="none" stroke="#353953"/>
+<path class="motion" d="M0 38h75l20-20h70m390 40h65l20-20h80" pathLength="100" stroke-dasharray="11 89"
+ stroke="url(#accent)" fill="none" stroke-width="2">
+<animate attributeName="stroke-dashoffset" from="100" to="0" dur="7s" repeatCount="indefinite"/>
+</path>
+<text x="360" y="46" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="24" fill="#f1effa" font-weight="500" text-anchor="middle">From ideas to real software.</text>
+
+</g>
+</svg>
