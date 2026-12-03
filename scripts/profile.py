@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlparse
 
-from art import MONO, SANS, THEMES, footer, hero, intro, label, project, rect, stack, svg
+from art import MONO, SANS, THEMES, footer, hero, intro, label, project, rect, stack, still_svg, svg
 from github_data import contribution_days, public_repos, request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -196,6 +196,8 @@ def main():
             })
         for name, content in outputs.items():
             write(f"assets/{name}-{theme}.svg", content)
+            if name.startswith(("banners/", "animations/")):
+                write(f"assets/{name}-static-{theme}.svg", still_svg(content))
 
 
 if __name__ == "__main__":

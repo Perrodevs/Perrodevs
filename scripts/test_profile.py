@@ -3,7 +3,7 @@ from datetime import date
 from unittest.mock import patch
 from xml.etree import ElementTree
 
-from art import THEMES, intro
+from art import THEMES, hero, intro, still_svg
 from github_data import contribution_days
 from profile import challenge, challenge_data, weekly_snake
 
@@ -36,6 +36,8 @@ class ProfileTest(unittest.TestCase):
             self.assertIsNotNone(calendar.find(".//svg:animateMotion", ns))
             typing = ElementTree.fromstring(intro(palette))
             self.assertEqual(len(typing.findall(".//svg:clipPath/svg:rect/svg:animate", ns)), 4)
+            static = ElementTree.fromstring(still_svg(hero(palette)))
+            self.assertFalse(static.findall(".//svg:animate", ns))
 
 
 if __name__ == "__main__":
