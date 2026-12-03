@@ -108,26 +108,35 @@ def hero(p):
 
 def intro(p):
     phrases = ["Software developer", "Building local AI systems", "Game developer", "Creating developer tools"]
-    extra = ""
     lines = []
-    # Discrete width steps expose one monospaced character at a time.
-    for i, phrase in enumerate(phrases):
-        width = len(phrase) * 13.3
-        values = [0] * (i * 60) + [j * 13.3 for j in range(len(phrase) + 1)]
-        values += [width] * (59 - len(phrase))
-        values += [0] * ((len(phrases) - i - 1) * 60)
-        name = f"reveal{i}"
-        extra += f'''<clipPath id="{name}"><rect x="69" y="0" width="{width if i == 0 else 0}" height="66">
-<animate attributeName="width" values="{';'.join(f'{v:.1f}' for v in values)}" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
-</rect></clipPath>'''
-        lines.append(f'<g class="motion" clip-path="url(#{name})">{label(70, 42, phrase, 22, p["ink"], weight=650)}</g>')
+    phrase_duration = 5
+    typing_interval = 0.08
+    duration = len(phrases) * phrase_duration
+    for index, phrase in enumerate(phrases):
+        end = (index + 1) * phrase_duration / duration
+        glyphs = []
+        for position, character in enumerate(phrase, start=1):
+            start = (index * phrase_duration + position * typing_interval) / duration
+            # Leave glyph sizing to the browser and reveal each glyph atomically.
+            values, times = ("0;1;0;0", f"0;{start:.4f};{end:.4f};1") if end < 1 else (
+                "0;1;1", f"0;{start:.4f};1"
+            )
+            glyphs.append(
+                f'<tspan opacity="{int(index == 0)}">{escape(character)}'
+                f'<animate attributeName="opacity" values="{values}" keyTimes="{times}" '
+                f'calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/></tspan>'
+            )
+        lines.append(
+            f'<text class="motion" x="70" y="42" font-family="{MONO}" font-size="22" '
+            f'fill="{p["ink"]}" font-weight="650" xml:space="preserve">{"".join(glyphs)}</text>'
+        )
     return svg("Software developer building local AI systems, games and tools.", 64, p, f'''
 {label(25, 42, "›_", 25, p['violet'], weight=700)}
 {''.join(lines)}
 <g class="still">{label(70, 42, phrases[0], 22, p['ink'], weight=650)}</g>
 <circle class="motion" cx="684" cy="34" r="4" fill="{p['blue']}">
 <animate attributeName="opacity" values=".25;.9;.25" dur="3.2s" repeatCount="indefinite"/></circle>
-''', extra=extra)
+''')
 
 
 def project(p, name, glyph, line, stack, status):

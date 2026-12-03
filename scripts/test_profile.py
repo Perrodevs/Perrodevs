@@ -34,10 +34,27 @@ class ProfileTest(unittest.TestCase):
             self.assertEqual(len(dashboard.findall(".//svg:g/svg:title", ns)), total)
             calendar = ElementTree.fromstring(weekly_snake(palette, {TODAY: 3}, TODAY, TODAY, "Public contributions"))
             self.assertIsNotNone(calendar.find(".//svg:animateMotion", ns))
-            typing = ElementTree.fromstring(intro(palette))
-            self.assertEqual(len(typing.findall(".//svg:clipPath/svg:rect/svg:animate", ns)), 4)
             static = ElementTree.fromstring(still_svg(hero(palette)))
             self.assertFalse(static.findall(".//svg:animate", ns))
+
+    def test_typing_reveals_whole_glyphs(self):
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+        phrases = ("Software developer", "Building local AI systems", "Game developer", "Creating developer tools")
+        for palette in THEMES.values():
+            markup = intro(palette)
+            root = ElementTree.fromstring(markup)
+            lines = root.findall(".//svg:text[@class='motion']", ns)
+            self.assertEqual(len(lines), len(phrases))
+            for line, phrase in zip(lines, phrases):
+                glyphs = line.findall("./svg:tspan", ns)
+                self.assertEqual([glyph.text for glyph in glyphs], list(phrase))
+                for glyph in glyphs:
+                    animation = glyph.find("./svg:animate", ns)
+                    self.assertEqual(animation.get("attributeName"), "opacity")
+                    self.assertEqual(animation.get("calcMode"), "discrete")
+            static = ElementTree.fromstring(still_svg(markup))
+            self.assertFalse(static.findall(".//svg:animate", ns))
+            self.assertIn(phrases[0], "".join(static.itertext()))
 
 
 if __name__ == "__main__":
