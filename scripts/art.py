@@ -1,5 +1,6 @@
 """Original SVG components for the PolloDEV profile."""
 from html import escape
+from xml.etree import ElementTree
 
 WIDTH = 720
 THEMES = {
@@ -62,6 +63,19 @@ def svg(title, height, p, content, *, width=WIDTH, extra="", background=None):
 </g>
 </svg>
 '''
+
+
+def still_svg(markup):
+    namespace = "http://www.w3.org/2000/svg"
+    ElementTree.register_namespace("", namespace)
+    root = ElementTree.fromstring(markup)
+    for parent in root.iter():
+        for child in list(parent):
+            if child.get("class") == "motion" or child.tag == f"{{{namespace}}}style":
+                parent.remove(child)
+            elif child.get("class") == "still":
+                del child.attrib["class"]
+    return ElementTree.tostring(root, encoding="unicode") + "\n"
 
 
 def hero(p):

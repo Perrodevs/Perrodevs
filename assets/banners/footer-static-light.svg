@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="77" viewBox="0 0 720 77" role="img" aria-labelledby="title">
+<title id="title">From ideas to real software.</title>
+<defs>
+  <linearGradient id="accent"><stop stop-color="#6741b3" /><stop offset="1" stop-color="#2358a0" /></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#e2d3ff" /><stop offset="1" stop-color="#e2d3ff" stop-opacity="0" /></radialGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e7e0f4" /></pattern>
+  <clipPath id="panel"><rect x="1" y="1" width="718" height="75" rx="17" /></clipPath>
+
+</defs>
+<rect x="1" y="1" width="718" height="75" rx="17" fill="#f7f5ff" stroke="#cbc3e2" />
+<g clip-path="url(#panel)">
+
+<path d="M0 38h75l20-20h70m390 40h65l20-20h80" fill="none" stroke="#cbc3e2" />
+<text x="360" y="46" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="24" fill="#211a35" font-weight="500" text-anchor="middle">From ideas to real software.</text>
+
+</g>
+</svg>

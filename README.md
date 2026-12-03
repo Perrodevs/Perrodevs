@@ -1,12 +1,16 @@
 <div align="center">
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/hero-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/hero-static-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banners/hero-light.svg">
   <img alt="PolloDEV — Build, experiment, ship" src="./assets/banners/hero-dark.svg" width="720">
 </picture>
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/intro-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/intro-static-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/intro-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banners/intro-light.svg">
   <img alt="Software developer building local AI systems, games and developer tools" src="./assets/banners/intro-dark.svg" width="720">
@@ -97,6 +101,8 @@ I build desktop apps, local AI systems, and games. I like making software that c
 </picture>
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/contribution-snake-static-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/contribution-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-light.svg">
   <img alt="Animated snake across the recent public GitHub activity calendar" src="./assets/animations/contribution-snake-dark.svg" width="720">
@@ -105,6 +111,8 @@ I build desktop apps, local AI systems, and games. I like making software that c
 [Explore GitHub activity](https://github.com/Perrodevs?tab=overview)
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/banners/footer-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/footer-static-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banners/footer-light.svg">
   <img alt="From ideas to real software." src="./assets/banners/footer-dark.svg" width="720">
