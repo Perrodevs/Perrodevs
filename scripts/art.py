@@ -43,7 +43,7 @@ def svg(title, height, p, content, *, width=WIDTH, extra="", background=None):
   <radialGradient id="halo"><stop stop-color="{p['glow']}"/><stop offset="1" stop-color="{p['glow']}" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="{p['grid']}"/></pattern>
   <clipPath id="panel"><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="17"/></clipPath>
-  {extra}
+{extra}
 '''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
 <title id="title">{escape(title)}</title>
