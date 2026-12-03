@@ -5,7 +5,7 @@
   <radialGradient id="halo"><stop stop-color="#e2d3ff"/><stop offset="1" stop-color="#e2d3ff" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e7e0f4"/></pattern>
   <clipPath id="panel"><rect x="1" y="1" width="718" height="75" rx="17"/></clipPath>
-  
+
 </defs>
 <style>
   .motion { display: inline }
