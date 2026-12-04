@@ -6,6 +6,13 @@ I write desktop tools, local AI systems and games for small screens. I like find
 
 [Visit my workshop](https://perrodevs.github.io/en/) · [Portafolio en español](https://perrodevs.github.io/)
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/resting-cat.png">
+  <img src="./assets/banners/workshop-cat.gif" width="64" alt="A small pixel cat walks past the workbench.">
+</picture>
+
+[Cat sprite by Shepardskin · CC0](https://lpc.opengameart.org/content/cat-sprites)
+
 ### On my workbench
 
 | Area | What I use |
