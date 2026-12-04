@@ -76,22 +76,6 @@ def challenge(p, total, projects, latest):
 ''')
 
 
-def update_summary(total, projects):
-    path = ROOT / "README.md"
-    template = path.read_text()
-    summary = f"**{len(projects)} of {total} complete** · {total - len(projects)} pending"
-    links = [f"- Day {day:02d} · [{item['name']}]({item['release']})" for day, item in sorted(projects.items())]
-    if links:
-        summary += "\n\n" + "\n".join(links)
-    start = "<!-- challenge:start -->"
-    end = "<!-- challenge:end -->"
-    before, _, tail = template.partition(start)
-    _, closing, after = tail.partition(end)
-    if not closing:
-        raise ValueError("README is missing its challenge markers")
-    path.write_text(f"{before}{start}\n{summary}\n{end}{after}", encoding="utf-8")
-
-
 def read_activity(start, end):
     try:
         return contribution_days(start, end), "Public contributions"
@@ -175,7 +159,6 @@ def main():
     parser.add_argument("--local", action="store_true", help="Generate art and challenge assets without GitHub API calls")
     args = parser.parse_args()
     total, projects, latest = challenge_data()
-    update_summary(total, projects)
     if not args.local:
         last = datetime.now(timezone.utc).date()
         first = last - timedelta(days=(last.weekday()+1) % 7 + 25*7)
