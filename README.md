@@ -1,44 +1,28 @@
-# poshoDEV
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/energy-saving.png">
+  <img src="./assets/banners/energy-saving.gif" width="100%" alt="Rain falls over a moonlit city beyond a Japanese study. A tabby sleeps beside a retro computer and a cup of tea.">
+</picture>
 
-<img src="./assets/banners/midnight.svg" alt="A cat keeps watch beside a retro terminal overlooking a quiet city at night." width="720">
+<h1 align="center">poshoDEV</h1>
+<p align="center">
+  <samp>省エネモード · Energy Saving Mode</samp><br>
+  <strong>Minimum effort. Maximum efficiency.</strong>
+</p>
 
-I write desktop tools, local AI systems and games for small screens. I like finding out how much a machine can do with the memory and hardware it already has.
+I build desktop apps, run AI locally and make games for small screens. My favorite optimization problem is getting more out of the hardware I already have.
 
 [Visit my workshop](https://perrodevs.github.io/en/) · [Portafolio en español](https://perrodevs.github.io/)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/resting-cat.png">
-  <img src="./assets/banners/workshop-cat.gif" width="64" alt="A small pixel cat walks past the workbench.">
-</picture>
+### On my desk
 
-[Cat sprite by Shepardskin · CC0](https://lpc.opengameart.org/content/cat-sprites)
+- **Desktop apps** — Rust, Tauri, React, TypeScript, Vite and SQLite.
+- **Local AI** — Python, LM Studio and Ollama on Apple Silicon.
+- **Game development** — C++17, devkitARM and libctru for Nintendo 3DS. Luau for Roblox.
 
-### On my workbench
+I work on macOS with Terminal, Git and GitHub Actions.
 
-| Area | What I use |
-| --- | --- |
-| Desktop apps | Rust, Tauri, React, TypeScript, Vite and SQLite |
-| Local AI | Python, LM Studio and Ollama on Apple Silicon |
-| Games | C++17, devkitARM and libctru for Nintendo 3DS. Luau for Roblox |
-| Everyday tools | macOS, Terminal, Git and GitHub Actions |
+### 30 days, 30 projects
 
-I’m building in public through [30 days, 30 projects](https://perrodevs.github.io/en/#challenge).
+I started with [DevPulse](https://github.com/Perrodevs/devpulse/releases/tag/v1.0.0-beta.1) on day one and [RetroMusic](https://github.com/Perrodevs/retromusic/releases/tag/v1.0.0-beta.1) on day two.
 
-### Public activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/repositories-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats/repositories-light.svg">
-  <img alt="Public repository counts, stars received and primary repository languages" src="./assets/stats/repositories-dark.svg" width="720">
-</picture>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-static-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/animations/contribution-snake-static-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/animations/contribution-snake-static-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/animations/contribution-snake-static-light.svg">
-  <img alt="Recent contributions to public repositories" src="./assets/animations/contribution-snake-static-dark.svg" width="720">
-</picture>
-
-
-[Contribution history on GitHub](https://github.com/Perrodevs?tab=overview)
+[Follow the challenge](https://perrodevs.github.io/en/#challenge) · [Contribution history](https://github.com/Perrodevs?tab=overview)
