@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/energy-saving.png">
-  <img src="./assets/banners/energy-saving.gif" width="100%" alt="Rain falls over a moonlit city beyond a Japanese study. A tabby sleeps beside a retro computer and a cup of tea.">
+  <img src="./assets/banners/energy-saving.gif" width="100%" alt="Rain falls over a moonlit city beyond a Japanese study. A MacBook Pro sits between two monitors, with a steaming cup on the left and a sleeping tabby on the right.">
 </picture>
 
 <h1 align="center">poshoDEV</h1>
